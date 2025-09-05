@@ -1,0 +1,24 @@
+{
+  "name": "@isergeevv/html-grid-app-example",
+  "version": "0.0.0",
+  "main": "./dist/cjs/index.js",
+  "scripts": {
+    "build": "rollup -c"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "description": "",
+  "devDependencies": {
+    "@isergeevv/html-grid-app-base": "^0.0.6",
+    "@isergeevv/html-grid-app-block-component": "^0.0.3",
+    "@isergeevv/html-grid-app-group-component": "^0.0.2",
+    "@isergeevv/html-grid-app-minimap-module": "^0.0.1",
+    "@isergeevv/html-grid-app-panel-module": "^0.0.2",
+    "@isergeevv/html-grid-app-toolbox-module": "^0.0.1",
+    "@rollup/plugin-node-resolve": "^16.0.1",
+    "rollup": "^4.50.0",
+    "rollup-plugin-typescript2": "^0.36.0"
+  }
+}
